@@ -50,10 +50,6 @@ This project is an interactive **Sales Data Analysis Dashboard** developed using
 3. Refresh the data if required.
 4. Explore the dashboard using the available slicers and filters.
 
-## 📷 Dashboard Preview
-
-> Add a screenshot of your dashboard here after uploading it to GitHub.
-
 ## 👩‍💻 Author
 
 **Disha Chaudhari**
